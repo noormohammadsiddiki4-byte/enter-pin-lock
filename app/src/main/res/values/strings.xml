@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">HUSH</string>
+    <string name="a11y_desc">Detects which app is opened so HUSH can ask for your PIN or fingerprint. It does not read or store anything on your screen.</string>
+</resources>
